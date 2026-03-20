@@ -1,0 +1,482 @@
+[
+  {
+    "name": "Themos",
+    "clean": "themos",
+    "com": "err",
+    "be": "err",
+    "origin": "grec θέμις (thémis)",
+    "meaning": "justice divine, ordre naturel"
+  },
+  {
+    "name": "Arkhé",
+    "clean": "arkhe",
+    "com": "err",
+    "be": "err",
+    "origin": "grec ἀρχή",
+    "meaning": "principe premier, fondement"
+  },
+  {
+    "name": "Dikaia",
+    "clean": "dikaia",
+    "com": "err",
+    "be": "err",
+    "origin": "grec δίκαιος",
+    "meaning": "ce qui est juste, équitable"
+  },
+  {
+    "name": "Praxis",
+    "clean": "praxis",
+    "com": "err",
+    "be": "err",
+    "origin": "grec πρᾶξις",
+    "meaning": "action concrète, mise en œuvre"
+  },
+  {
+    "name": "Kleos",
+    "clean": "kleos",
+    "com": "err",
+    "be": "err",
+    "origin": "grec κλέος",
+    "meaning": "renommée, ce qu'on obtient en défendant ses droits"
+  },
+  {
+    "name": "Eunoia",
+    "clean": "eunoia",
+    "com": "err",
+    "be": "err",
+    "origin": "grec εὔνοια",
+    "meaning": "bienveillance, bonne intention"
+  },
+  {
+    "name": "Sotira",
+    "clean": "sotira",
+    "com": "err",
+    "be": "err",
+    "origin": "grec σωτηρία",
+    "meaning": "protection, sauvegarde"
+  },
+  {
+    "name": "Thaleia",
+    "clean": "thaleia",
+    "com": "err",
+    "be": "err",
+    "origin": "grec θάλεια",
+    "meaning": "épanouissement, floraison"
+  },
+  {
+    "name": "Phoros",
+    "clean": "phoros",
+    "com": "err",
+    "be": "err",
+    "origin": "grec φόρος",
+    "meaning": "celui qui porte (la cause)"
+  },
+  {
+    "name": "Nomos",
+    "clean": "nomos",
+    "com": "err",
+    "be": "err",
+    "origin": "grec νόμος",
+    "meaning": "la règle, la loi naturelle"
+  },
+  {
+    "name": "Vindar",
+    "clean": "vindar",
+    "com": "err",
+    "be": "err",
+    "origin": "latin vindicare",
+    "meaning": "revendiquer, défendre ses droits"
+  },
+  {
+    "name": "Aequo",
+    "clean": "aequo",
+    "com": "err",
+    "be": "err",
+    "origin": "latin aequus",
+    "meaning": "égal, juste, équitable"
+  },
+  {
+    "name": "Claro",
+    "clean": "claro",
+    "com": "err",
+    "be": "err",
+    "origin": "latin clarus",
+    "meaning": "clair, limpide, évident"
+  },
+  {
+    "name": "Tutela",
+    "clean": "tutela",
+    "com": "err",
+    "be": "err",
+    "origin": "latin tutela",
+    "meaning": "protection, garde"
+  },
+  {
+    "name": "Firmio",
+    "clean": "firmio",
+    "com": "err",
+    "be": "err",
+    "origin": "latin firmus",
+    "meaning": "solide, ferme, fiable"
+  },
+  {
+    "name": "Nexara",
+    "clean": "nexara",
+    "com": "err",
+    "be": "err",
+    "origin": "latin nexus + ara",
+    "meaning": "lien sacré, connexion protectrice"
+  },
+  {
+    "name": "Resolu",
+    "clean": "resolu",
+    "com": "err",
+    "be": "err",
+    "origin": "latin resolvere",
+    "meaning": "résoudre, dénouer"
+  },
+  {
+    "name": "Pactum",
+    "clean": "pactum",
+    "com": "err",
+    "be": "err",
+    "origin": "latin pactum",
+    "meaning": "accord, entente"
+  },
+  {
+    "name": "Candeo",
+    "clean": "candeo",
+    "com": "err",
+    "be": "err",
+    "origin": "latin candere",
+    "meaning": "briller, être lumineux"
+  },
+  {
+    "name": "Salvor",
+    "clean": "salvor",
+    "com": "err",
+    "be": "err",
+    "origin": "latin salvare",
+    "meaning": "sauver, préserver"
+  },
+  {
+    "name": "Trygg",
+    "clean": "trygg",
+    "com": "err",
+    "be": "err",
+    "origin": "norrois tryggr",
+    "meaning": "sûr, en sécurité, protégé"
+  },
+  {
+    "name": "Vordr",
+    "clean": "vordr",
+    "com": "err",
+    "be": "err",
+    "origin": "norrois vörðr",
+    "meaning": "gardien, protecteur"
+  },
+  {
+    "name": "Bríga",
+    "clean": "briga",
+    "com": "err",
+    "be": "err",
+    "origin": "celtique brigā",
+    "meaning": "force, puissance, valeur"
+  },
+  {
+    "name": "Fyrd",
+    "clean": "fyrd",
+    "com": "err",
+    "be": "err",
+    "origin": "vieil anglais fyrd",
+    "meaning": "défense collective"
+  },
+  {
+    "name": "Skjald",
+    "clean": "skjald",
+    "com": "err",
+    "be": "err",
+    "origin": "norrois skjöldr",
+    "meaning": "bouclier, protection"
+  },
+  {
+    "name": "Taran",
+    "clean": "taran",
+    "com": "err",
+    "be": "err",
+    "origin": "celtique Taranis",
+    "meaning": "tonnerre, force de frappe"
+  },
+  {
+    "name": "Ailm",
+    "clean": "ailm",
+    "com": "err",
+    "be": "err",
+    "origin": "ogham celtique",
+    "meaning": "arbre de la connaissance, sagesse"
+  },
+  {
+    "name": "Danu",
+    "clean": "danu",
+    "com": "err",
+    "be": "err",
+    "origin": "celtique Danu",
+    "meaning": "rivière nourricière, abondance"
+  },
+  {
+    "name": "Runa",
+    "clean": "runa",
+    "com": "err",
+    "be": "err",
+    "origin": "norrois rún",
+    "meaning": "secret, conseil, mystère résolu"
+  },
+  {
+    "name": "Freyr",
+    "clean": "freyr",
+    "com": "err",
+    "be": "err",
+    "origin": "norrois Freyr",
+    "meaning": "seigneur, paix, prospérité"
+  },
+  {
+    "name": "Nyaya",
+    "clean": "nyaya",
+    "com": "err",
+    "be": "err",
+    "origin": "sanskrit न्याय",
+    "meaning": "justice, logique, raisonnement"
+  },
+  {
+    "name": "Dharva",
+    "clean": "dharva",
+    "com": "err",
+    "be": "err",
+    "origin": "sanskrit dhruva",
+    "meaning": "ferme, constant, fiable"
+  },
+  {
+    "name": "Raksha",
+    "clean": "raksha",
+    "com": "err",
+    "be": "err",
+    "origin": "sanskrit रक्षा",
+    "meaning": "protection, défense"
+  },
+  {
+    "name": "Satva",
+    "clean": "satva",
+    "com": "err",
+    "be": "err",
+    "origin": "sanskrit sattva",
+    "meaning": "essence pure, vérité"
+  },
+  {
+    "name": "Moksha",
+    "clean": "moksha",
+    "com": "err",
+    "be": "err",
+    "origin": "sanskrit मोक्ष",
+    "meaning": "libération, résolution"
+  },
+  {
+    "name": "Kshema",
+    "clean": "kshema",
+    "com": "err",
+    "be": "err",
+    "origin": "sanskrit क्षेम",
+    "meaning": "sécurité, bien-être"
+  },
+  {
+    "name": "Davar",
+    "clean": "davar",
+    "com": "err",
+    "be": "err",
+    "origin": "persan دادور",
+    "meaning": "celui qui rend justice"
+  },
+  {
+    "name": "Rashn",
+    "clean": "rashn",
+    "com": "err",
+    "be": "err",
+    "origin": "persan رشن",
+    "meaning": "juste, droit (ange de la justice)"
+  },
+  {
+    "name": "Mitra",
+    "clean": "mitra",
+    "com": "err",
+    "be": "err",
+    "origin": "sanskrit/persan",
+    "meaning": "ami, allié, contrat"
+  },
+  {
+    "name": "Bodhi",
+    "clean": "bodhi",
+    "com": "err",
+    "be": "err",
+    "origin": "sanskrit बोधि",
+    "meaning": "éveil, compréhension"
+  },
+  {
+    "name": "Pravda",
+    "clean": "pravda",
+    "com": "err",
+    "be": "err",
+    "origin": "slave правда",
+    "meaning": "vérité, justice"
+  },
+  {
+    "name": "Zakon",
+    "clean": "zakon",
+    "com": "err",
+    "be": "err",
+    "origin": "slave закон",
+    "meaning": "la loi, la règle"
+  },
+  {
+    "name": "Mirno",
+    "clean": "mirno",
+    "com": "err",
+    "be": "err",
+    "origin": "slave мирно",
+    "meaning": "paisible, résolution pacifique"
+  },
+  {
+    "name": "Sloga",
+    "clean": "sloga",
+    "com": "err",
+    "be": "err",
+    "origin": "slave слога",
+    "meaning": "harmonie, accord"
+  },
+  {
+    "name": "Volya",
+    "clean": "volya",
+    "com": "err",
+    "be": "err",
+    "origin": "slave воля",
+    "meaning": "volonté, liberté"
+  },
+  {
+    "name": "Litigon",
+    "clean": "litigon",
+    "com": "err",
+    "be": "err",
+    "origin": "latin litigare + suffixe -on",
+    "meaning": "combattant du litige, champion"
+  },
+  {
+    "name": "Solvea",
+    "clean": "solvea",
+    "com": "err",
+    "be": "err",
+    "origin": "latin solvere + suffixe -ea",
+    "meaning": "celle qui résout"
+  },
+  {
+    "name": "Juriva",
+    "clean": "juriva",
+    "com": "err",
+    "be": "err",
+    "origin": "latin ius + viva",
+    "meaning": "le droit vivant, accessible"
+  },
+  {
+    "name": "Clareo",
+    "clean": "clareo",
+    "com": "err",
+    "be": "err",
+    "origin": "latin clarus + neo",
+    "meaning": "nouvelle clarté"
+  },
+  {
+    "name": "Aegis",
+    "clean": "aegis",
+    "com": "err",
+    "be": "err",
+    "origin": "grec αἰγίς",
+    "meaning": "bouclier protecteur de Zeus"
+  },
+  {
+    "name": "Lexora",
+    "clean": "lexora",
+    "com": "err",
+    "be": "err",
+    "origin": "latin lex + ora",
+    "meaning": "la parole du droit"
+  },
+  {
+    "name": "Pacifex",
+    "clean": "pacifex",
+    "com": "err",
+    "be": "err",
+    "origin": "latin pax + facere",
+    "meaning": "celui qui fait la paix"
+  },
+  {
+    "name": "Remida",
+    "clean": "remida",
+    "com": "err",
+    "be": "err",
+    "origin": "latin remedium + ida",
+    "meaning": "celle qui remédie"
+  },
+  {
+    "name": "Validis",
+    "clean": "validis",
+    "com": "err",
+    "be": "err",
+    "origin": "latin validus",
+    "meaning": "fort, qui a de la valeur"
+  },
+  {
+    "name": "Quieto",
+    "clean": "quieto",
+    "com": "err",
+    "be": "err",
+    "origin": "latin quietus",
+    "meaning": "tranquille, résolu, en paix"
+  },
+  {
+    "name": "Nordia",
+    "clean": "nordia",
+    "com": "err",
+    "be": "err",
+    "origin": "norrois norðr + ia",
+    "meaning": "guide du nord, direction"
+  },
+  {
+    "name": "Fundara",
+    "clean": "fundara",
+    "com": "err",
+    "be": "err",
+    "origin": "latin fundare + ara",
+    "meaning": "fondation sacrée"
+  },
+  {
+    "name": "Kreddo",
+    "clean": "kreddo",
+    "com": "err",
+    "be": "err",
+    "origin": "latin credo",
+    "meaning": "confiance, je crois"
+  },
+  {
+    "name": "Ombudar",
+    "clean": "ombudar",
+    "com": "err",
+    "be": "err",
+    "origin": "suédois ombudsman",
+    "meaning": "représentant du peuple"
+  },
+  {
+    "name": "Themara",
+    "clean": "themara",
+    "com": "err",
+    "be": "err",
+    "origin": "grec θέμις + ara",
+    "meaning": "justice sacrée"
+  }
+]
